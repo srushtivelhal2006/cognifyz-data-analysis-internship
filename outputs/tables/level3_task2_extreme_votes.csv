@@ -1,0 +1,21 @@
+Restaurant ID,Restaurant Name,City,Votes,Aggregate rating,Price range,Cuisines,Category
+51705,Toit,Bangalore,10934,4.8,4,"Italian, American, Pizza",Highest Voted
+51040,Truffles,Bangalore,9667,4.7,2,"American, Burger, Cafe",Highest Voted
+308322,Hauz Khas Social,New Delhi,7931,4.3,3,"Continental, American, Asian, North Indian",Highest Voted
+20404,Peter Cat,Kolkata,7574,4.3,3,"Continental, North Indian",Highest Voted
+56618,AB's - Absolute Barbecues,Bangalore,6907,4.6,3,"European, Mediterranean, North Indian",Highest Voted
+20842,Barbeque Nation,Kolkata,5966,4.9,3,"North Indian, Chinese",Highest Voted
+58882,Big Brewsky,Bangalore,5705,4.5,3,"Finger Food, North Indian, Italian, Continental, Thai, South Indian",Highest Voted
+94286,AB's - Absolute Barbecues,Hyderabad,5434,4.9,3,"European, Mediterranean, North Indian",Highest Voted
+54162,The Black Pearl,Bangalore,5385,4.1,3,"North Indian, European, Mediterranean",Highest Voted
+20870,BarBQ,Kolkata,5288,4.2,2,"Chinese, North Indian",Highest Voted
+18398616,Aha Bites,Gurgaon,0,0.0,1,"Fast Food, North Indian",Lowest Voted
+18291229,Achoos Food Corner,Gurgaon,0,0.0,1,"South Indian, Chinese, Mughlai",Lowest Voted
+18457856,Food Town,Noida,0,0.0,1,"Chinese, North Indian, South Indian",Lowest Voted
+18440163,Zaika Restaurant,New Delhi,0,0.0,1,"Mughlai, North Indian",Lowest Voted
+18293989,Smily Cakes,New Delhi,0,0.0,1,Bakery,Lowest Voted
+18449949,Roll Junction,New Delhi,0,0.0,1,North Indian,Lowest Voted
+18291231,Gopi Sweets & Caters,Gurgaon,0,0.0,1,"Mithai, North Indian",Lowest Voted
+18458335,Tanishk Gourmet Indian,Gurgaon,0,0.0,2,"North Indian, Mughlai, Seafood",Lowest Voted
+18471335,Solty Hotel,Gurgaon,0,0.0,1,North Indian,Lowest Voted
+18349508,OMG Tiffinz,Gurgaon,0,0.0,1,"North Indian, Chinese",Lowest Voted

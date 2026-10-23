@@ -1,0 +1,7 @@
+Rating text,Count,Average_Char_Length,Average_Word_Count,Average_Rating
+Excellent,301,9.0,1.0,4.66
+Very Good,1079,9.0,2.0,4.17
+Good,2100,4.0,1.0,3.68
+Average,3737,7.0,1.0,3.05
+Poor,186,4.0,1.0,2.3
+Not rated,2148,9.0,2.0,0.0

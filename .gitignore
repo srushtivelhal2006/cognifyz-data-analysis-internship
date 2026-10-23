@@ -1,0 +1,59 @@
+# Python Bytecode and Compilation Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments and Package Distributions
+.venv/
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Checkpoints
+.ipynb_checkpoints
+
+# Unit Test and Coverage Caches
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# IDE and Editor Directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets, Environment and Credential Files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Local Submission Archives (Preserved locally for portal upload)
+*.zip
+*.tar.gz
